@@ -265,3 +265,18 @@ drains the command queue before exiting.)
 - [x] Step 6 (phase-1 numbering): first live round trip — DONE, twice
 - [x] Funding, live run, conversational interface
 - [ ] Git init + first commit + GitHub push-readiness check (step 5, below)
+
+## Step 5 — REPO READINESS
+
+- `git init` in build/; first commit `a31d361` (20 files: src, scripts,
+  README, BUILD-LOG, package.json, .env.example, .gitignore,
+  data/.gitkeep). Runtime state correctly excluded by .gitignore:
+  `data/ledger.json`, `data/runtime-config.json`, `data/KILL`, `.env`,
+  plus defense-in-depth secret patterns (`*.keystore`, `keystore*.json`,
+  `*password*`). No `.env` exists in the repo; the keystore/password are
+  only path-referenced via env vars and live outside the repo.
+- GitHub push: **NOT possible yet** — `gh auth status` reports "You are
+  not logged into any GitHub hosts" on this VM. The repo is fully
+  commit-ready locally; to publish, the user needs to authenticate GitHub
+  on this VM once (`gh auth login`, device flow) or provide an empty
+  GitHub repo + credentials. No push was attempted.
