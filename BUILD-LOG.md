@@ -264,7 +264,7 @@ drains the command queue before exiting.)
 
 - [x] Step 6 (phase-1 numbering): first live round trip — DONE, twice
 - [x] Funding, live run, conversational interface
-- [ ] Git init + first commit + GitHub push-readiness check (step 5, below)
+- [x] Git init + first commit + GitHub push-readiness check (step 5, below)
 
 ## Step 5 — REPO READINESS
 
