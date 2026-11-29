@@ -280,3 +280,54 @@ drains the command queue before exiting.)
   commit-ready locally; to publish, the user needs to authenticate GitHub
   on this VM once (`gh auth login`, device flow) or provide an empty
   GitHub repo + credentials. No push was attempted.
+
+---
+
+# PHASE 3 — demo video + submission package (2026-11-29)
+
+## Demo recording session (live, scripted by demo/driver.sh)
+
+A third live session was run specifically for the demo video: a real
+tmux session (agent left, chat right-top, operator right-bottom)
+recorded with asciinema. Before recording, a prep swap stocked WHSK for
+staging: buy 3.0 USDT → 0.039935 WHSK,
+`0x2536e27616956e486cfdf16f1819328a7b10536b374f6dab91f080dab7118adc`.
+Runtime config was reset to threshold 0.5% so the video shows the live
+retune to 0.008% through chat.
+
+Two more full autonomous cycles, both exited on signal-flip:
+
+- Entry `0x37a11a5b2bc7af013d28f7166f9f449c954421a4f0dfb011b57a8be1e2d038da`
+  → exit `0xa6e1af6ace9172f4ac2c4e186bbc0da151e26c9a65ae8991777f5fc5d0522f09`,
+  realised −0.000841 USDT
+- Entry `0x670db6557ff1de4efb9ef165ce5e0b72061c9ac242f0fbe5b0e1ba47acef465e`
+  → exit `0xde19fdcd4a2dbe8f9eb0e129bf425cb44eabb7161f439bfeec5ec790d1142703`,
+  realised −0.000841 USDT
+- Kill switch demonstrated on camera (`kill on` → agent prints
+  KILL SWITCH ACTIVE → `kill off` → clean stop).
+
+**All-time ledger totals: 4 closed trades, 8 trade records, 0 open,
+net realised −0.00349666695719808 USDT (0W / 4L)** — all fee drag on
+sub-fee dislocations, as disclosed. Final balances: tHSK 0.03233 |
+USDT 1.01946 | WHSK 0.05130.
+
+## Demo video (final)
+
+- **File:** `~/workspace/hsk-sprint/demo/ogut-trader-demo.mp4`
+- **Duration:** 192.9 s (3:13) · **Size:** 11,209,724 bytes ·
+  **Format:** H.264, 1920×1080, 30 fps, no audio (captions only, by design)
+- Pipeline: asciinema cast (200×50 tmux, `demo/session.cast`) → trimmed
+  cast → agg GIF (1.5× speed, Monokai, DejaVu Sans Mono) → ffmpeg
+  (scale/pad to 1080p, ASS captions burned in, 4 s title card prepended).
+- Captions: `demo/captions.ass`; verbatim script + shot list:
+  `submission/DEMO-SCRIPT.md`. Verified by frame extraction (title,
+  ENTRY beat, kill-switch beat all render correctly).
+
+## Submission package
+
+- `submission/BUIDL.md` — project name **Ogut Trader**, tagline, full
+  description, ≤280-char short version, track + team.
+- `submission/DEMO-SCRIPT.md` — caption script + Demo Day live notes.
+- `submission/CHECKLIST.md` — form fields: everything ready except the
+  Git link (blocked on GitHub auth on this VM) and DoraHacks
+  registration (in progress separately).
