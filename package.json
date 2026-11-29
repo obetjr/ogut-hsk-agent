@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "description": "Autonomous AI trading agent on HSKSwap (Uniswap V3 fork) — HashKey Chain testnet. Spread/TWAP signal, strict risk layer with kill switch, full PnL ledger.",
+  "license": "MIT",
+  "name": "hsk-horizon-agent",
+  "private": true,
+  "scripts": {
+    "agent": "node src/agent.js",
+    "agent:dry": "DRY_RUN=1 node src/agent.js",
+    "agent:once": "node src/agent.js --once",
+    "fund": "node scripts/fund.js",
+    "price": "node src/cli.js price",
+    "quote": "node src/cli.js quote",
+    "status": "node src/cli.js status",
+    "chat": "node src/chat.js",
+    "stage": "node scripts/stage.js"
+  },
+  "type": "commonjs",
+  "version": "0.1.0"
+}

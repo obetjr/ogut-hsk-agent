@@ -1,0 +1,11 @@
+node_modules/
+.env
+data/ledger.json
+data/runtime-config.json
+data/KILL
+*.log
+# Secrets defense-in-depth: the real keystore + password live OUTSIDE this
+# repo (path-referenced via env only) — never let one be committed by accident.
+*.keystore
+keystore*.json
+*password*
